@@ -184,6 +184,11 @@ footer{text-align:center;color:var(--mut);padding:40px;border-top:1px solid var(
       <div><div class="tag">Ombor va hisobot tizimi</div><h3><a href="https://omborpro1.uz/" target="_blank" rel="noopener">OMBORpro</a></h3><p>Ulgurji savdo uchun ombor tizimi: mahsulot qoldig'i, mijozlar, yuk xatlari (PDF chop etish), xarajatlar, foyda va cashback hisobotlari. Har bir xodimga alohida ruxsat beriladi, telefonda ham qulay ishlaydi.</p><div class="chips"><span>Django</span><span>PostgreSQL</span><span>PDF</span><span>Rollar va ruxsatlar</span><span>VPS + SSL</span></div></div>
     </div>
     <div class="p rv">
+      <a class="scr" href="https://t.me/ovqat1dostavka_bot" target="_blank" rel="noopener" aria-label="Yetkazib berish botini ochish"><div class="bar"><i></i><i></i><i></i></div>
+        <img class="shot" src="img/projects/dostavka-bot.jpg" alt="Ovqat yetkazib berish boti mini ilovasi skrinshotlari" loading="lazy" width="1200" height="750"></a>
+      <div><div class="tag">Telegram bot + Mini App · 4-kun</div><h3><a href="https://t.me/ovqat1dostavka_bot" target="_blank" rel="noopener">Ovqat yetkazib berish boti</a></h3><p>Mijoz Telegram ichidagi ilovada menyudan tanlaydi, savatni to'ldiradi, xaritada manzilini belgilaydi va buyurtma beradi. Buyurtma kanalga lokatsiya bilan tushadi, mijoz holatini (qabul qilindi, yo'lda, yetkazildi) kuzatib boradi. Admin panel, kunlik Excel/PDF hisobot va yopiq rejim bor. Hozir ikki biznesda ishlayapti.</p><div class="chips"><span>Python</span><span>aiogram</span><span>Mini App</span><span>Leaflet xarita</span><span>VPS + SSL</span></div></div>
+    </div>
+    <div class="p rv">
       <a class="scr" href="https://30kun-30loyiha-texnopolvon.netlify.app/3-kun/" target="_blank" rel="noopener" aria-label="Fast-food konstruktorini ochish"><div class="bar"><i></i><i></i><i></i></div>
         <img class="shot" src="img/projects/burger-konstruktor.jpg" alt="Fast-food konstruktori skrinshoti" loading="lazy" width="1200" height="750"></a>
       <div><div class="tag">Veb-ilova · Konstruktor · 3-kun</div><h3><a href="https://30kun-30loyiha-texnopolvon.netlify.app/3-kun/" target="_blank" rel="noopener">Fast-food konstruktor</a></h3><p>Mijoz burger, hot-dog yoki sendvichni qatlamma-qatlam o'zi yig'adi: narx va kaloriya jonli hisoblanadi, buyurtma oshxonaga va Telegramga boradi. Qatlam rasmlari lokal AI bilan yaratilgan.</p><div class="chips"><span>HTML/JS</span><span>AI grafika</span><span>Telegram API</span><span>Netlify</span></div></div>
@@ -276,7 +281,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)
 // card tilt + spotlight
 document.querySelectorAll('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--x',x+'px');c.style.setProperty('--y',y+'px');c.style.transform=`perspective(800px) rotateY(${(x/r.width-.5)*10}deg) rotateX(${(.5-y/r.height)*10}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
 // days
-document.getElementById('days').innerHTML=Array.from({length:30},(_,i)=>`<div class="d ${i<2?'done':''}">${i+1}</div>`).join('');
+document.getElementById('days').innerHTML=Array.from({length:30},(_,i)=>`<div class="d ${i<4?'done':''}">${i+1}</div>`).join('');
 // network bg
 const cv=document.getElementById('net'),x=cv.getContext('2d');let P=[];
 function rs(){cv.width=innerWidth;cv.height=innerHeight;P=Array.from({length:Math.min(80,innerWidth/15)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}rs();addEventListener('resize',rs);
